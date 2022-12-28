@@ -12,4 +12,7 @@ Line 8
 .
 
 Shops:
-see in [code](https://youtube.com)
+No because this division is old.
+
+lands:
+No because this division is old.

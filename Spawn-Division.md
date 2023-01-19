@@ -13,7 +13,7 @@ Railway Lines:
 
 Railway Whole Map:
 
-![](https://github.com/carlminecraft/RoCarl/blob/Spawn-division/map/map.png)
+
 
 Shops:
 No because this division is old.

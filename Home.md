@@ -1,9 +1,3 @@
-Welcome to the RoCarl Map wiki!
-
-The server IP of RoCarl: 
-`carlcraft_.aternos.me`
-
-Version: 1.12.2
 
 .
 

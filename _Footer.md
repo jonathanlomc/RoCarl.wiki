@@ -1,6 +1,6 @@
 Useful Links:
 
-Youtube Channel: [https://youtube.com/channel/UCbl5IVYyLUlIaKSCKLP3hvQ](https://youtube.com/channel/UCbl5IVYyLUlIaKSCKLP3hvQ)
+Youtube Channel: [https://youtube.com/channel/UCbl5IVYyLUlIaKSCKLP3hvQ](https://www.youtube.com/@jonathan_lo_1990)
 
 Buy Me A Coffee: [https://www.buymeacoffee.com/carlminecraft](https://www.buymeacoffee.com/carlminecraft)
 
